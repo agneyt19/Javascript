@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+let a = [];
+
+for (let i = 0; i < 10; i++) {
+  a[i] = (i + 1) * 2;
+}
+
+for (let i = 0; i < 10; i++) {
+  document.write(a[i] + "<br>");
+}
+
+</script>
+<script>
+    //JS program to check whether a number is in the array and if present print the location
+    o=[2,3,4,5,1]
+    t=2
+    let i;
+    for ( i = 0; i < o.length; i++)
+{
+if(o[i]===t){
+    break;
+}
+
+}
+if(t<o.length)
+{
+    document.write("found number at" + (i+1))
+}
+else{
+    document.write("not found sorry")
+}
+</script>
+<script>
+//JS program to remove an element pesent in a specific location
+  o=[2,3,4,5,1]
+    t=2
+    let k;
+    for ( k = 0; k < o.length; k++)
+{
+if(o[k]===t){
+o[k]-=t;
+ document.write("ejected element",o[k]) 
+    break;
+}
+
+
+}
+if(o[k]!=t)
+{
+    document.write("no element")
+}
+
+</script>
+
+</body>
+</html>

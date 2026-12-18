@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>JS Exercises - Part 2 (Forms & Assignments)</title>
+
+</head>
+<body>
+<h1>JS Exercises - Part 2 (Forms &amp; Assignments)</h1>
+
+<!-- ================= 46 ================= -->
+<div>
+  <h3>46. Details as an object (values from text boxes)</h3>
+  Name: <input id="n46"> Age: <input id="a46"> City: <input id="c46">
+  <button onclick="q46()">Show</button>
+  <div id="o46"></div>
+</div>
+
+<!-- ================= 55 ================= -->
+<div>
+  <h3>55. Fruits array - print the fruit at the selected index</h3>
+  <div id="fruitlist"></div>
+  Select index: <select id="s55" onchange="q55()"><option value="">--select--</option></select>
+  <div id="o55"></div>
+</div>
+
+<!-- ================= List 1 ================= -->
+<div>
+  <h3>List 1. Student ID card</h3>
+  Name: <input id="sn"> Roll no: <input id="sr"><br>
+  Class: <input id="sc"> Division: <input id="sd"><br>
+  Blood group: <input id="sb"><br>
+  Address: <textarea id="sa"></textarea><br>
+  <button onclick="studentCard()">Create ID card</button>
+  <div id="card1"></div>
+</div>
+
+<!-- ================= List 2 ================= -->
+<div>
+  <h3>List 2. Assign a project</h3>
+  <div id="page2a">
+    <b>Projects:</b>
+    <ol id="tasklist"></ol>
+    Name: <input id="name2">
+    Select project number: <select id="idx2"></select>
+    <button onclick="assign()">Assign</button>
+  </div>
+  <div id="page2b" style="display:none">
+    <p id="res2"></p>
+    <button onclick="back2()">Back</button>
+  </div>
+</div>
+
+<!-- ================= List 3 ================= -->
+<div>
+  <h3>List 3. Operation based on dropdown</h3>
+  <input id="x3" placeholder="First number">
+  <select id="o3"><option>+</option><option>-</option><option>*</option></select>
+  <input id="y3" placeholder="Second number">
+  <button onclick="op3()">Calculate</button>
+  <div id="r3"></div>
+</div>
+
+<!-- ================= List 4 ================= -->
+<div>
+  <h3>List 4. Signup page</h3>
+  Name: <input id="sname"> Username: <input id="su"> Password: <input id="sp" type="password">
+  <button onclick="signup()">Sign up</button>
+  <h3>Login page</h3>
+  Username: <input id="lu"> Password: <input id="lp" type="password">
+  <button onclick="login()">Login</button>
+  <div id="lr"></div>
+</div>
+
+<!-- ================= List 5 ================= -->
+<div>
+  <h3>List 5. Person ID card</h3>
+  Name: <input id="pn"> Phone no: <input id="pp"><br>
+  Address: <textarea id="pa"></textarea><br>
+  <button onclick="personCard()">Create ID card</button>
+  <div id="card5"></div>
+</div>
+
+<hr>
+<h2>JS Assignments</h2>
+
+<!-- ================= Assignment 1 ================= -->
+<div>
+  <h3>1. Dynamic calculator</h3>
+  <input id="disp" readonly><br>
+  <div id="keys"></div>
+</div>
+
+<!-- ================= Assignment 2 ================= -->
+<div>
+  <h3>2. Registration form</h3>
+  Name: <input id="an"><br>
+  Address: <textarea id="aa" rows="3" cols="30"></textarea><br>
+  Degree:
+  <input type="radio" name="deg" value="Btech" onclick="deg(this.value)"> Btech
+  <input type="radio" name="deg" value="Mtech" onclick="deg(this.value)"> Mtech
+  <input type="radio" name="deg" value="MCA" onclick="deg(this.value)"> MCA
+  <input type="radio" name="deg" value="Others" onclick="deg(this.value)"> Others
+  <div id="others" style="display:none">
+    <select><option>BCA</option><option>PGDCA</option><option>BCom</option><option>MPhil</option></select>
+  </div>
+</div>
+
+<!-- ================= Assignment 3 ================= -->
+<div>
+  <h3>3. Compare two numbers</h3>
+  First Number: <input id="f3"><br>
+  Second Number: <input id="s3"><br>
+  <button onclick="cmp()">Compare</button>
+  <div id="c3"></div>
+</div>
+
+<!-- ================= Assignment 4 ================= -->
+<div>
+  <h3>4. Roll number -> student name</h3>
+  Name: <input id="nm4"> <button onclick="addName()">Submit</button><br>
+  Enter Roll number: <select id="roll4" onchange="showName()"><option value="">--</option></select>
+  <div id="r4"></div>
+</div>
+
+<!-- ================= Assignment 5 ================= -->
+<div>
+  <h3>5. Areas</h3>
+  Enter side of square: <input id="sq5"> <button onclick="sq()">Area of square</button>
+  <div id="rsq"></div>
+  Enter the length: <input id="l5"> Enter the breadth: <input id="b5"> <button onclick="rect()">Area of rectangle</button>
+  <div id="rrect"></div>
+  Enter radius: <input id="r5"> <button onclick="circ()">Area of Circle</button>
+  <div id="rcirc"></div>
+</div>
+
+<!-- ================= Assignment 6 ================= -->
+<div>
+  <h3>6. Enter elements and print the array</h3>
+  Enter element: <input id="e6"> <button onclick="add6()">Add</button>
+  <div id="o6">The Entered array is: </div>
+</div>
+
+<!-- ================= Assignment 7 ================= -->
+<div>
+  <h3>7. Array operations</h3>
+  Enter element: <input id="e7"> <button onclick="add7()">Add</button>
+  <div>The Entered array is: <span id="arr7"></span></div>
+  <div>Index <select id="i7" onchange="show7()"></select> th element is: <span id="v7"></span></div>
+  <div>The array in sorted order is: <span id="sort7"></span></div>
+  <div>Search: <input id="s7"> <button onclick="search7()">Search</button> <span id="sr7"></span></div>
+  <div>The reversed array is: <span id="rev7"></span></div>
+</div>
+
+<!-- ================= Assignment 8 ================= -->
+<div>
+  <h3>8. Subject marks and grade</h3>
+  Name of Subject: <input id="sub8"><br>
+  Mark: <input id="mk8"><br>
+  <button onclick="add8()">Submit</button>
+  <div id="o8"></div>
+</div>
+
+<!-- ================= Assignment 9 ================= -->
+<div>
+  <h3>9. Students and grades</h3>
+  <div id="t9"></div>
+  <br>
+  Enter name: <input id="n9"><br>
+  Enter mark (only to add / update a student): <input id="m9"><br>
+  <button onclick="find9()">Submit</button>
+  <button onclick="avg9()">Class Average</button>
+  <div id="r9"></div>
+</div>
+
+<!-- ================= Assignment 10 ================= -->
+<div>
+  <h3>10. Largest element</h3>
+  Enter element: <input id="e10"> <button onclick="add10()">Add</button>
+  <button onclick="max10()">Maximum</button>
+  <div id="o10"></div>
+</div>
+
+<!-- ================= Assignment 11 & 12 ================= -->
+<div>
+  <h3>11 &amp; 12. Reverse a number (both questions ask the same thing)</h3>
+  Enter number: <input id="n11"> <button onclick="rev()">Reverse</button>
+  <div id="r11"></div>
+</div>
+
+<script>
+// grade for percentage / marks (used by assignments 8 and 9)
+function grade(pct) {
+  if (pct > 90) return "A+";
+  else if (pct >= 80) return "A";
+  else if (pct >= 70) return "B+";
+  else if (pct >= 60) return "C+";
+  else if (pct >= 50) return "C";
+  else return "Below 50 (Fail)";
+}
+
+// ---------- 46 ----------
+function q46() {
+  let person = {
+    name: document.getElementById("n46").value,
+    age: document.getElementById("a46").value,
+    city: document.getElementById("c46").value
+  };
+  document.getElementById("o46").innerHTML = "Name: " + person.name + "<br>Age: " + person.age + "<br>City: " + person.city;
+}
+
+// ---------- 55 ----------
+let fruits = ["Apple", "Banana", "Mango", "Orange", "Grapes"];
+document.getElementById("fruitlist").innerHTML = "Fruits: " + fruits.join(", ");
+for (let i = 0; i < fruits.length; i++) {
+  document.getElementById("s55").innerHTML += "<option value='" + i + "'>" + i + "</option>";
+}
+function q55() {
+  let idx = document.getElementById("s55").value;
+  if (idx == "") { document.getElementById("o55").innerHTML = ""; return; }
+  document.getElementById("o55").innerHTML = "Fruit at index " + idx + " is " + fruits[idx];
+}
+
+// ---------- List 1 ----------
+function studentCard() {
+  document.getElementById("card1").innerHTML = "<b>STUDENT ID CARD</b><hr>" +
+    "Name: " + document.getElementById("sn").value + "<br>Roll no: " + document.getElementById("sr").value +
+    "<br>Class: " + document.getElementById("sc").value + "<br>Division: " + document.getElementById("sd").value +
+    "<br>Blood group: " + document.getElementById("sb").value + "<br>Address: " + document.getElementById("sa").value;
+}
+
+// ---------- List 2 ----------
+let tasks = ["Library Management", "Calculator", "Online Quiz", "To-Do List", "Weather App"];
+for (let i = 0; i < tasks.length; i++) {
+  document.getElementById("tasklist").innerHTML += "<li>" + tasks[i] + "</li>";
+  document.getElementById("idx2").innerHTML += "<option value='" + (i + 1) + "'>" + (i + 1) + "</option>";
+}
+function assign() {
+  document.getElementById("page2a").style.display = "none";          // "new page" = hide form, show result
+  document.getElementById("page2b").style.display = "block";
+  document.getElementById("res2").innerHTML = "<b>" + document.getElementById("name2").value + "</b> have been assigned with <b>" +
+    tasks[document.getElementById("idx2").value - 1] + "</b> project";
+}
+function back2() {
+  document.getElementById("page2a").style.display = "block";
+  document.getElementById("page2b").style.display = "none";
+}
+
+// ---------- List 3 ----------
+function op3() {
+  let a = Number(document.getElementById("x3").value), b = Number(document.getElementById("y3").value), o = document.getElementById("o3").value, r;
+  if (o == "+") r = a + b;
+  else if (o == "-") r = a - b;
+  else r = a * b;
+  document.getElementById("r3").innerHTML = "Result: " + a + " " + o + " " + b + " = " + r;
+}
+
+// ---------- List 4 (localStorage; plain password is fine for a class exercise only) ----------
+function signup() {
+  let u = document.getElementById("su").value, pw = document.getElementById("sp").value;
+  if (u == "" || pw == "") { alert("Please enter username and password"); return; }
+  localStorage.setItem("user_" + u, JSON.stringify({ name: document.getElementById("sname").value, pass: pw }));
+  alert("Signed up successfully. Now login.");
+}
+function login() {
+  let data = localStorage.getItem("user_" + document.getElementById("lu").value);
+  if (data != null && JSON.parse(data).pass == document.getElementById("lp").value) {
+    document.getElementById("lr").innerHTML = "Valid user. Welcome " + JSON.parse(data).name;
+  } else {
+    document.getElementById("lr").innerHTML = "Invalid user";
+  }
+}
+
+// ---------- List 5 ----------
+function personCard() {
+  document.getElementById("card5").innerHTML = "<b>PERSON ID CARD</b><hr>" +
+    "Name: " + document.getElementById("pn").value + "<br>Phone no: " + document.getElementById("pp").value + "<br>Address: " + document.getElementById("pa").value;
+}
+
+// ---------- Assignment 1: calculator ----------
+let keys = ["7", "8", "9", "/", "4", "5", "6", "*", "1", "2", "3", "-", "0", ".", "=", "+", "C"];
+let kb = "";
+for (let i = 0; i < keys.length; i++) {
+  kb += '<button onclick="key(\'' + keys[i] + '\')">' + keys[i] + '</button>';
+  if ((i + 1) % 4 == 0) kb += "<br>";
+}
+document.getElementById("keys").innerHTML = kb;
+function key(k) {
+  if (k == "C") {
+    document.getElementById("disp").value = "";
+  } else if (k == "=") {
+    if (document.getElementById("disp").value == "") return;
+    try { document.getElementById("disp").value = eval(document.getElementById("disp").value); }   // input comes only from the buttons
+    catch (e) { document.getElementById("disp").value = "Error"; }
+  } else {
+    document.getElementById("disp").value += k;
+  }
+}
+
+// ---------- Assignment 2 ----------
+function deg(v) {
+  document.getElementById("others").style.display = (v == "Others") ? "block" : "none";
+}
+
+// ---------- Assignment 3 ----------
+function cmp() {
+  let a = Number(document.getElementById("f3").value), b = Number(document.getElementById("s3").value);
+  if (a > b) document.getElementById("c3").innerHTML = a + " is greater than " + b;
+  else if (a < b) document.getElementById("c3").innerHTML = a + " is less than " + b;
+  else document.getElementById("c3").innerHTML = "Both numbers are equal";
+}
+
+// ---------- Assignment 4 ----------
+let names = [];
+function addName() {
+  names.push(document.getElementById("nm4").value);
+  document.getElementById("nm4").value = "";
+  let o = "<option value=''>--</option>";
+  for (let i = 0; i < names.length; i++) {
+    o += "<option value='" + i + "'>" + (i + 1) + "</option>";     // roll no = entered order
+  }
+  document.getElementById("roll4").innerHTML = o;
+}
+function showName() {
+  let v = document.getElementById("roll4").value;
+  document.getElementById("r4").innerHTML = (v == "") ? "" : "Student name: " + names[v];
+}
+
+// ---------- Assignment 5 ----------
+function sq() {
+  let s = Number(document.getElementById("sq5").value);
+  document.getElementById("rsq").innerHTML = "Area of square = " + s * s;
+}
+function rect() {
+  let l = Number(document.getElementById("l5").value), b = Number(document.getElementById("b5").value);
+  document.getElementById("rrect").innerHTML = "Area of rectangle = " + l * b;
+}
+function circ() {
+  let r = Number(document.getElementById("r5").value);
+  document.getElementById("rcirc").innerHTML = "Area of circle = " + (Math.PI * r * r).toFixed(2);
+}
+
+// ---------- Assignment 6 ----------
+let arr6 = [];
+function add6() {
+  arr6.push(document.getElementById("e6").value);
+  document.getElementById("e6").value = "";
+  document.getElementById("o6").innerHTML = "The Entered array is: " + arr6.join(", ");
+}
+
+// ---------- Assignment 7 ----------
+let arr7 = [];
+function add7() {
+  arr7.push(document.getElementById("e7").value);
+  document.getElementById("e7").value = "";
+  document.getElementById("arr7").innerHTML = arr7.join(", ");
+  let o = "";
+  for (let i = 0; i < arr7.length; i++) {
+    o += "<option>" + i + "</option>";
+  }
+  document.getElementById("i7").innerHTML = o;
+  show7();
+  document.getElementById("sort7").innerHTML = arr7.slice().sort(function (a, b) {
+    if (!isNaN(a) && !isNaN(b)) return a - b;           // numbers
+    return a < b ? -1 : a > b ? 1 : 0;                  // words
+  }).join(", ");
+  document.getElementById("rev7").innerHTML = arr7.slice().reverse().join(", ");
+}
+function show7() {
+  document.getElementById("v7").innerHTML = arr7[document.getElementById("i7").value];
+}
+function search7() {
+  let pos = arr7.indexOf(document.getElementById("s7").value);
+  document.getElementById("sr7").innerHTML = (pos == -1) ? "Not found" : "Found at index " + pos;
+}
+
+// ---------- Assignment 8 ----------
+let subs = [], mks = [];
+function add8() {
+  subs.push(document.getElementById("sub8").value);
+  mks.push(Number(document.getElementById("mk8").value));
+  document.getElementById("sub8").value = "";
+  document.getElementById("mk8").value = "";
+  let total = 0, list = "";
+  for (let i = 0; i < mks.length; i++) {
+    total += mks[i];
+    list += subs[i] + " : " + mks[i] + "<br>";
+  }
+  let pct = total / mks.length;            // each subject is out of 100
+  document.getElementById("o8").innerHTML = list + "Total: " + total + "<br>Percentage: " + pct.toFixed(2) +
+    "%<br><b>Grade: " + grade(pct) + "</b>";
+}
+
+// ---------- Assignment 9 ----------
+let stu = { David: 80, Vinoth: 77, Divya: 88, Ishitha: 95, Thomas: 68 };
+function table9() {
+  let h = "<table border='1' cellpadding='6'><tr><th>Student Name</th><th>Marks</th></tr>";
+  for (let k in stu) {
+    h += "<tr><td>" + k + "</td><td>" + stu[k] + "</td></tr>";
+  }
+  document.getElementById("t9").innerHTML = h + "</table>";
+}
+table9();
+function find9() {
+  let n = document.getElementById("n9").value.trim(), m = document.getElementById("m9").value;
+  if (m !== "") {                          // a mark was typed: add / update the student
+    stu[n] = Number(m);
+    table9();
+  }
+  if (stu.hasOwnProperty(n)) {
+    document.getElementById("r9").innerHTML = n + " - Marks: " + stu[n] + " - Grade: " + grade(stu[n]);
+  } else {
+    document.getElementById("r9").innerHTML = "Student not found";
+  }
+}
+function avg9() {
+  let sum = 0, count = 0;
+  for (let k in stu) {
+    sum += stu[k];
+    count++;
+  }
+  document.getElementById("r9").innerHTML = "Class average mark = " + (sum / count).toFixed(2);
+}
+
+// ---------- Assignment 10 ----------
+let arr10 = [];
+function add10() {
+  arr10.push(Number(document.getElementById("e10").value));
+  document.getElementById("e10").value = "";
+  document.getElementById("o10").innerHTML = "Array: " + arr10.join(", ");
+}
+function max10() {
+  if (arr10.length == 0) { alert("Enter some elements first"); return; }
+  let m = arr10[0];
+  for (let i = 1; i < arr10.length; i++) {
+    if (arr10[i] > m) m = arr10[i];
+  }
+  document.getElementById("o10").innerHTML = "Array: " + arr10.join(", ") + "<br>Largest element: " + m;
+}
+
+// ---------- Assignment 11 & 12 ----------
+function rev() {
+  let n = document.getElementById("n11").value, r = "";
+  for (let i = n.length - 1; i >= 0; i--) {
+    r += n[i];
+  }
+  document.getElementById("r11").innerHTML = "Reverse of " + n + " = " + r;
+}
+</script>
+</body>
+</html>

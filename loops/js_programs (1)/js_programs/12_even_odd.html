@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head><title>Even or Odd</title></head>
+<body>
+<h2>Even or Odd</h2>
+Number: <input type="number" id="n">
+<button onclick="check()">Check</button>
+<p id="result"></p>
+<script>
+function check() {
+  let r;
+  if (document.getElementById("n").value == "") {
+    r = "Enter a number";
+  } else {
+    let n = document.getElementById("n").valueAsNumber;
+    if (n % 2 == 0) r = n + " is Even";
+    else r = n + " is Odd";
+  }
+  document.getElementById("result").innerHTML = r;
+}
+</script>
+</body>
+</html>

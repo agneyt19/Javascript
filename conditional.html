@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditional Statement</title>
+</head>
+<body>
+    <script>
+        
+        let a=7;
+        if(a%2==0){
+            document.write("<br> " + a + " is even");
+        }
+        else{
+            document.write("<br> " + a + " is odd");
+        }
+        
+         let x=4;
+         let c=1;
+         let d=10;
+         
+         
+         if(x>d){
+            if(x>c){
+                document.write("<br> " + x + " is greater than both " + c + " and " + d);
+            }
+            else{
+                document.write("<br> " + c + " is greater than both " + x + " and " + d);
+            }
+            document.write("<br> " + x + " is greater than " + d);
+         }
+         else if(c>d){
+            document.write("<br> " + c + " is greater than " + d);
+         }
+         else{
+            document.write("<br> " + d + " is greater than both " + x + " and " + c);
+         }
+         
+         let b=85;
+        if(b>=90){
+            document.write("<br> Grade is A");
+        }
+        else if(b>=80 && b<90){
+            document.write("<br> Grade is B");
+        }
+        else if(b>=70 && b<80){ 
+            document.write("<br> Grade is C");
+        }
+        else if(b>=60 && b<70){
+            document.write("<br> Grade is D");
+        }
+        else{
+            document.write("<br> Grade is F");
+        }
+            
+        </script>
+</body>
+</html>

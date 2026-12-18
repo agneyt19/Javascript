@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head><title>Circle</title></head>
+<body>
+<h2>Circle Area and Circumference</h2>
+Radius: <input type="number" id="r"><br><br>
+<button onclick="calc()">Calculate</button>
+<p id="result"></p>
+<script>
+function calc() {
+  if (document.getElementById("r").value == "" || document.getElementById("r").valueAsNumber < 0) {
+    document.getElementById("result").innerHTML = "Enter a valid radius";
+    return;
+  }
+  let r = document.getElementById("r").valueAsNumber;
+  let area = Math.PI * r * r;
+  let circ = 2 * Math.PI * r;
+  document.getElementById("result").innerHTML =
+    "Area: " + area.toFixed(3) + "<br>Circumference: " + circ.toFixed(3);
+}
+</script>
+</body>
+</html>

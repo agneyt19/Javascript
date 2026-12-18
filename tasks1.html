@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+</head>
+<body>
+    <script>document.write("<h1>About Me</h1>")</script>
+    <div id="temp"></div>
+    <p>My name is AGNEY. I am a Btech graduate. I am interested in javascript and web development.</p>
+    <script>
+        e1=document.createElement("p")
+        e1.textContent= "Agney"
+        d1=document.getElementById("temp")
+        d1.appendChild(e1)
+    </script>
+    <script>document.write("<br><h1>list of cinemas</h1>")</script>
+    <div id="temp1"></div>
+    <script>
+        e2=document.createElement("p")
+        e2.textContent="List of cinemas"
+        ul=document.createElement("ul")
+        l1=document.createElement("li")
+        l1.textContent="ODESSEY"
+        l2=document.createElement("li")
+        l2.textContent="DUNE"
+        l3=document.createElement("li")
+        l3.textContent="STARWARS"
+        ul.appendChild(l1)
+        ul.appendChild(l2)
+        ul.appendChild(l3)
+        d2=document.getElementById("temp1")
+        d2.appendChild(e2)
+        d2.appendChild(ul)
+    </script>
+    <div id="temp2">
+    <p> <b>Cakes: </b></p>
+</div>
+
+<script>
+    e3 = document.createElement("select")
+
+    e4 = document.createElement("option")
+    e4.textContent= "vancho"
+    e3.appendChild(e4)
+
+    e5 = document.createElement("option")
+    e5.textContent= "chocolate"
+    e3.appendChild(e5)
+
+    e6 = document.createElement("option")
+    e6.textContent = "red velvet"
+    e3.appendChild(e6)
+    d2 = document.getElementById("temp2")
+    document.write("<br>")
+    d2.appendChild(e3)
+    document.write("<br>options: " + e3.value)
+
+
+    
+</script>
+<script>document.write("<h1>Conditional statements</h1>")</script>
+<script>
+    temp=90
+    if(temp<0)
+{
+    document.write("freezing weather")
+}
+else if(temp<=10)
+{
+    document.write("very cold weather")
+}
+else if (temp <= 20)
+{
+    document.write("Cold weather")
+}
+else if (temp <= 30)
+{
+    document.write(" <br>Normal in Temp")
+}
+else if (temp <= 40)
+{
+    document.write("Its Hot")
+}
+else
+{
+    document.write("Its Very Hot")
+}
+
+</script>
+<script>document.write("<h1>quadratic equation</h1>")</script>
+<script>
+a = 1
+b = -5
+c = 6
+
+d=(b*b)-(4*a*c)
+
+if(d>0)
+{
+    root1=(-b+Math.sqrt(d))/(2*a)
+    root2=(-b-Math.sqrt(d))/(2*a)
+
+    document.write("Root 1: " , root1)
+    document.write("<br>Root 2: " , root2)
+}
+else if (d==0)
+{
+    root=-b/(2*a)
+
+    document.write("Equal roots: " , root)
+}
+else
+{
+    document.write("Roots are imaginary")
+}
+</script>
+<script>document.write("<h1>positive, negative or zero</h1>")</script>
+<script>
+a = -2
+
+if(a>0)
+{
+    document.write(a + " is positive")
+}
+else if (a<0)
+{
+    document.write(a + " is negative")
+}
+else
+{
+    document.write(a + " is zero")
+}
+
+</script>
+<script>document.write("<h1>Multiple of 3 or 7</h1>")</script>
+<script>
+a=35
+
+if(a>0 && (a%3 == 0 || a%7 ==0))
+{
+    document.write("Multiple of 3 or 7")
+}
+else
+{
+    document.write("Not a multiple of 3 or 7")
+}
+</script>
+
+<script>document.write("<h1>zero, positive or negative</h1>")</script>
+<script>
+a= -5
+
+if(a > 0)
+{
+    document.write("Positive")
+}
+else if (a<0)
+{
+    document.write("Negative")
+}
+else
+{
+    document.write("Zero")
+}
+</script>
+
+<script>document.write("</br><h1>smallest among three numbers</h1>")</script>
+<script>
+a= 10
+b= 5
+c= 15
+
+if (a<b && a<c)
+{
+    document.write("Smallest: " , a)
+}
+else if (b<c)
+{
+    document.write("Smallest: " , b)
+}
+else
+{
+    document.write("Smallest: " , c)
+}
+</script>
+
+<script>document.write("<h1>largest among two numbers</h1>")</script>
+<script>
+a= 10
+b= 20
+
+if (a>b)
+{
+    document.write("Largest: " , a)
+}
+else
+{
+    document.write("Largest: " , b)
+}
+</script>
+<script>document.write("<h1>perimeter</h1>")</script>
+<script>
+s= 5
+len= 10
+b= 5
+r= 7
+a = 5
+b = 6
+c = 7
+
+square = 4 * s
+rectangle = 2 * (len + b)
+circle = 2 * 3.14 * r
+triangle = a + b + c
+
+document.write("Perimeter of Square: " , square)
+document.write("<br>Perimeter of Rectangle: " , rectangle)
+document.write("<br>Perimeter of Circle: " , circle)
+document.write("<br>Perimeter of Triangle: " , triangle)
+</script>
+<script>document.write("<h1>Interest</h1>")</script>
+<script>
+p = 10000
+r = 5
+t = 2
+
+si= (p * r * t) / 100
+ci= p * Math.pow((1 + r/100), t) - p
+
+document.write("Simple Interest: " , si)
+document.write("<br>Compound Interest: " , ci)
+</script>
+<script>document.write("<h1>area</h1>")</script>
+<script>
+s= 5
+r= 7
+len= 10
+b= 5
+base = 8
+height = 6
+
+square = s*s
+circle = 3.14 * r* r
+rectangle = len * b
+triangle = 0.5 * base * height
+
+document.write("Area of Square: " ,square)
+document.write("<br>Area of Circle: ",circle)
+document.write("<br>Area of Rectangle: ",rectangle)
+document.write("<br>Area of Triangle: " ,triangle)
+</script>
+<script>document.write("<h1>cube</h1>")</script>
+<script>
+a= 5
+cube= a * a * a
+
+document.write("Cube: " ,cube)
+</script>
+<script>document.write("<h1>square</h1>")</script>
+<script>
+a = 5
+square= a * a
+document.write("Square: " ,square)
+</script>
+<script>document.write("<h1>c to f</h1>")</script>
+<script>
+c = 30
+
+f = (c * 9/5) + 32
+
+document.write("F: " ,f)
+</script>
+<script>document.write("<h1>swap</h1>")</script>
+<script>
+a = 10
+b = 20
+
+a= a + b
+b= a - b
+a= a - b
+
+
+document.write("A = " ,a)
+document.write("<br>B = " , b)
+</script>
+<script>document.write("<h1>swap using temp</h1>")</script>
+<script>
+a= 10
+b= 20
+
+temp= a
+a= b
+b= temp
+
+document.write("A = " , a)
+document.write("<br>B = " ,b)
+</script>
+<script>document.write("<h1>str replace</h1>")</script>
+<script>
+str1 = "I like to play video games."
+str2 = "I don't like Hide & seek"
+
+document.write(str1.replace("like", "don't like"))
+document.write("<br>")
+document.write(str2.replace("like", "don't like"))
+</script>
+
+<script>document.write("<h1>uppercase</h1>")</script>
+<script>
+fname = "Agney"
+lname = "t"
+place = "Kannur"
+
+document.write("My name is " , fname.toUpperCase() + " " + lname.toUpperCase())
+document.write("<br>place: " , place.toUpperCase())
+</script>
+<script>document.write("<h1>age</h1>")</script>
+<script>
+age = 24
+brother = age+10
+
+document.write("I am " + age + " yrs old and my brother is 10 yrs older to me.")
+document.write(" He is now " + brother + " years old.")
+</script>
+<script>document.write("<h1>result and type</h1>")</script>
+<script>
+str1 = "Hello"
+str2 = "Hello"
+
+result = (str1 == str2)
+
+document.write("Result: " + result)
+document.write("<br>Type: " + typeof(result))
+</script>
+<script>document.write("<h1>substring</h1>")</script>
+<script>
+str = "MongoDB is a decentralised distributed ledger"
+
+document.write(str.substr(0, 48))
+</script>
+<script>document.write("<h1>replace db</h1>")</script>
+<script>
+str = "MongoDB is a decentralised distributed ledger. MongoDB can eliminate centralisation."
+
+document.write(str.replace(/MongoDB/g,"Blockchain"))
+</script>
+<script>document.write("<h1>extract substring</h1>")</script>
+<script>
+str = "You can study anything if u have a will to do it";
+
+s1 = str.substring(0, 13);              
+s2 = str.substring(0, 3).toLowerCase();  
+s3 = str.substring(35, 39);              
+s4 = str.substring(43);                  
+
+document.write(s1 + " " + s2 + " " + s3 + " " + s4);
+</script>
+<script>document.write("<h1>fname and lname</h1>")</script>
+<script>
+fname = "Agney"
+lname = "t"
+
+document.write(fname.toUpperCase() + " " + lname.toUpperCase())
+</script>
+<script>
+    document.write("<h1>ternary operator</h1>")
+    let age=8;
+       let r=age>=18 ? "eligible to vote " : "Ineligible to vote"
+        document.write("<br> "+ age +" of age  is an " + r);
+    </script>
+    
+    <script>
+        document.write("<h1>celsius to fahrenheit</h1>")
+        let celsius = 31;
+        let fahrenheit = (celsius * 9/5) + 32;
+        document.write("<br>" + celsius + "°C is equal to " + fahrenheit + "°F");
+    </script>
+   
+    <script>
+        document.write("<h1>square of a number</h1>")
+        let num = 5;
+        let square = num * num;
+        document.write("<br>The square of " + num + " is: " , square);
+        
+        document.write("<h1>cube of a number</h1>")
+        let num1 = 5;
+        let cube = num1 * num1 * num1;
+        document.write("<br>The cube of " + num1 + " is: " , cube);
+        document.write("<h1>product of three numbers</h1>")
+        let num2 = -5;
+        let num3 = 2;
+        let num4 = 3;
+        let product = num2 * num3 * num4;
+        let sign = product > 0 ? "positive" : product < 0 ? "negative" : "zero";
+        document.write("<br>The product of the three numbers is: " + product , " (" + sign + ")");
+
+    </script>
+</body>
+</html>

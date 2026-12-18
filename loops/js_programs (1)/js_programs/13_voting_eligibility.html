@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head><title>Voting Eligibility</title></head>
+<body>
+<h2>Voting Eligibility</h2>
+Age: <input type="number" id="age">
+<button onclick="check()">Check</button>
+<p id="result"></p>
+<script>
+function check() {
+  let r;
+  if (document.getElementById("age").value == "") {
+    r = "Enter your age";
+  } else {
+    let age = document.getElementById("age").valueAsNumber;
+    if (age < 0) r = "Enter a valid age";
+    else if (age >= 18) r = "Eligible to vote";
+    else r = "Not eligible to vote";
+  }
+  document.getElementById("result").innerHTML = r;
+}
+</script>
+</body>
+</html>

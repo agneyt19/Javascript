@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <input type="number" id="a" placeholder="First number">
+  <input type="number" id="b" placeholder="Second number">
+  <button onclick="sum()">Find Sum</button>
+
+  <p id="result"></p>
+  <script>
+function sum() {
+    a= Number(document.getElementById("a").value);
+    b= Number(document.getElementById("b").value);
+
+      document.getElementById("result").textContent = "Sum: " + (a+b);
+    }
+    </script>
+    <input type="text" id="c" placeholder="Username">
+<input type="password" id="d" placeholder="Password">
+<button onclick="login()">Login</button>
+<p id="r"></p>
+
+<script>
+  const x = "agney";
+  const y = "1234";
+
+  function login() {
+    const a = document.getElementById("c").value;
+    const b = document.getElementById("d").value;
+    const result = document.getElementById("r");
+
+    if (a === x && b === y) {
+      result.textContent = "Username and password match!";
+    } else {
+      result.textContent = "Username or password is incorrect.";
+    }
+  }
+</script>
+<label for="task">Task:</label>
+<input type="text" id="task" placeholder="Enter a task">
+<button onclick="addTask()" id="add">Add</button>
+
+<div id="tasks"></div>
+<p id="x"></p>
+<script>
+  function addTask() {
+    const input = document.getElementById("task");
+    const taskText = input.value;
+   
+
+    const row = document.createElement("div");
+    const label = document.createElement("span");
+    label.textContent = taskText + " ";
+
+    const addButton = document.createElement("button");
+    addButton.textContent = "edit";
+     addButton.onclick =function() {
+   document.getElementById(x).textContent="item found"
+     }
+    //}
+    
+
+
+    const deleteButton = document.createElement("button");
+    deleteButton.textContent = "Delete";
+    deleteButton.onclick = function () {
+      row.remove();
+    };
+
+    row.append(label, addButton, " ", deleteButton);
+    document.getElementById("tasks").appendChild(row);
+    input.value = "";
+  }
+</script>
+  
+
+
+
+</body>
+</html>
+
+</div>
+
+<script>
+ 
+
+</script>
+
+
+

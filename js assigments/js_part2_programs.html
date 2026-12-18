@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>JS Exercises - Part 2 (Programs)</title>
+</head>
+<body>
+<h1>JS Exercises - Part 2 (Programs)</h1>
+
+<script>
+
+function h(t) { document.write("<h3>" + t + "</h3>"); }
+function p(t) { document.write(t + "<br>"); }
+function pm(m) {                       
+  document.write("<pre>");
+  for (let i = 0; i < m.length; i++) {
+    document.write(m[i].join(" ") + "\n");
+  }
+  document.write("</pre>");
+}
+
+// ===================== 38 =====================
+h("38. Films list");
+let films = ["Premam", "Drishyam", "Avesham", "Bramayugam", "Kumbalangi Nights", "Manjummel Boys", "Aadujeevitham", "2018"];
+p("List: " + films);
+p("Most favourite film: " + films[0]);
+films.push("Lucifer");
+p("After adding one more film: " + films);
+let popped = films.pop();
+p("Popped element: " + popped + " | List: " + films);
+films.splice(1, 1);                    
+p("After deleting the least interested film (Drishyam): " + films);
+p("New array from 3rd to 6th position: " + films.slice(2, 6));
+p("Position of Avesham (film of my favourite actor): " + films.indexOf("Avesham"));
+p("Is Avesham on the list? " + films.includes("Avesham"));
+
+// ===================== 39 =====================
+h("39. Sort array in descending order (sort & reverse)");
+let arr = [8, 2, 6, 7, 3, 1];
+arr.sort(function (a, b) { return a - b; });   
+arr.reverse();                                  
+p(arr);
+
+// ===================== 40 =====================
+h("40. Matrix");
+pm([[2, 4, 6], [8, 10, 12], [14, 16, 18]]);
+
+// ===================== 41 =====================
+h("41. Matrix");
+pm([[2, 4, 6], [8, 10], [12]]);
+
+// ===================== 42 =====================
+h("42. Matrix");
+pm([[2], [4, 6], [8, 10, 12], [14, 16, 18, 20]]);
+
+// ===================== 43 =====================
+h("43. Transpose of matrix");
+let m = [[5, 10, 15], [20, 25, 30], [35, 40, 45]];
+let t = [];
+for (let i = 0; i < 3; i++) {
+  t[i] = [];
+  for (let j = 0; j < 3; j++) {
+    t[i][j] = m[j][i];
+  }
+}
+pm(t);
+
+// ===================== 44 =====================
+h("44. Matrix multiplication (A x B)");
+let A = [[1, 2, 3], [4, 5, 6], [7, 8, 9]];
+let B = [[9, 8, 7], [6, 5, 4], [3, 2, 1]];
+let R = [];
+for (let i = 0; i < 3; i++) {
+  R[i] = [];
+  for (let j = 0; j < 3; j++) {
+    R[i][j] = 0;
+    for (let k = 0; k < 3; k++) {
+      R[i][j] = R[i][j] + A[i][k] * B[k][j];
+    }
+  }
+}
+pm(R);
+
+// ===================== 45 =====================
+h("45. Matrix pattern");
+document.write("<pre>");
+for (let i = 3; i >= 1; i--) {
+  for (let j = 1; j <= i; j++) {
+    document.write("* ");
+  }
+  document.write("\n");
+}
+document.write("</pre>");
+
+// ===================== 57 =====================
+h("57. Student details as an object, printed using key");
+let student = { rollno: 1, name: "Anu", class: "BCA", address: "Ahmedabad" };
+p("Roll no : " + student.rollno);
+p("Name    : " + student.name);
+p("Class   : " + student["class"]);
+p("Address : " + student.address);
+p("--- using for...in (key : value) ---");
+for (let key in student) {
+  p(key + " : " + student[key]);
+}
+
+
+h("New: Remove a character at a specified position");
+function removeChar(str, pos) {
+  return str.slice(0, pos) + str.slice(pos + 1);
+}
+p("removeChar('Hello', 1) = " + removeChar("Hello", 1));
+
+// ===================== Loop =====================
+h("Reverse a number");
+let num = 1234, rev = 0;
+while (num > 0) {
+  rev = rev * 10 + num % 10;
+  num = Math.floor(num / 10);
+}
+p("Reverse of 1234 = " + rev);
+
+h("Last digit of three positive integers is the same");
+function sameLastDigit(a, b, c) {
+  return a % 10 == b % 10 && b % 10 == c % 10;
+}
+p("(123, 33, 3) -> " + sameLastDigit(123, 33, 3));
+p("(12, 34, 56) -> " + sameLastDigit(12, 34, 56));
+
+h("Armstrong number");
+function isArmstrong(n) {
+  let temp = n, sum = 0;
+  while (temp > 0) {
+    let d = temp % 10;
+    sum = sum + d * d * d;          
+    temp = Math.floor(temp / 10);
+  }
+  return sum == n;
+}
+p("153 is Armstrong? " + isArmstrong(153));
+p("123 is Armstrong? " + isArmstrong(123));
+
+h("Fibonacci (first 10 terms)");
+let f1 = 0, f2 = 1;
+document.write(f1 + " " + f2 + " ");
+for (let i = 3; i <= 10; i++) {
+  let f3 = f1 + f2;
+  document.write(f3 + " ");
+  f1 = f2;
+  f2 = f3;
+}
+p("");
+
+h("Factorial");
+let fact = 1;
+for (let i = 1; i <= 5; i++) {
+  fact = fact * i;
+}
+p("Factorial of 5 = " + fact);
+
+h("Pattern using nested for loop");
+document.write("<pre>");
+for (let i = 1; i <= 5; i++) {
+  for (let j = 1; j <= i; j++) {
+    document.write("* ");
+  }
+  document.write("\n");
+}
+document.write("</pre>");
+
+h("Student total marks -> A+ grade (true / false)");
+function isAPlus(total, finalExam) {
+  let min = 89;
+  if (finalExam == true) {
+    min = 90;
+  }
+  return total >= min && total <= 100;
+}
+p("isAPlus(89)        = " + isAPlus(89));
+p("isAPlus(89, true)  = " + isAPlus(89, true));
+p("isAPlus(90, true)  = " + isAPlus(90, true));
+p("isAPlus(70)        = " + isAPlus(70));
+
+// ===================== Condition (JavaScript) =====================
+h("Average marks of students and grade");
+function gradeOf(mark) {
+  if (mark < 60) return "F";
+  else if (mark < 70) return "D";
+  else if (mark < 80) return "C";
+  else if (mark < 90) return "B";
+  else return "A";
+}
+let marks = { David: 80, Vinoth: 77, Divya: 88, Ishitha: 95, Thomas: 68 };
+let sum = 0, count = 0;
+for (let name in marks) {
+  p(name + " : " + marks[name] + " -> Grade " + gradeOf(marks[name]));
+  sum = sum + marks[name];
+  count++;
+}
+let average = sum / count;
+p("<b>Average = " + average + " -> Grade " + gradeOf(average) + "</b>");
+
+// ===================== Array section =====================
+h("Array: total marks");
+let sm = [78, 85, 90, 66, 72];
+let total = 0;
+for (let i = 0; i < sm.length; i++) {
+  total = total + sm[i];
+}
+p("Marks: " + sm + " | Total = " + total);
+
+h("Array: change an element");
+sm[2] = 95;
+p("After changing 3rd element to 95: " + sm);
+
+h("Array: pattern");
+document.write("<pre>");
+for (let i = 1; i <= 4; i++) {
+  document.write("*".repeat(i) + "\n");
+}
+document.write("</pre>");
+
+h("Array: remove an element");
+sm.splice(1, 1);                      
+p("After removing 2nd element: " + sm);
+
+h("String: each character, replace a character, count vowels");
+let str = "Programming";
+document.write("Each character: ");
+for (let i = 0; i < str.length; i++) {
+  document.write(str[i] + " ");
+}
+p("");
+p("Replace 'm' with 'M': " + str.replaceAll("m", "M"));
+let vowels = 0;
+for (let i = 0; i < str.length; i++) {
+  if ("aeiouAEIOU".includes(str[i])) {
+    vowels++;
+  }
+}
+p("Number of vowels in " + str + " = " + vowels);
+
+h("Enter marks of a student -> total and grade");
+function gradeByPercent(pct) {
+  if (pct > 90) return "A+";
+  else if (pct >= 80) return "A";
+  else if (pct >= 70) return "B+";
+  else if (pct >= 60) return "B";
+  else if (pct >= 50) return "C+";
+  else if (pct >= 40) return "C";
+  else return "Fail";
+}
+let stuMarks = [85, 78, 92, 66, 74];       
+let stuTotal = 0;
+for (let i = 0; i < stuMarks.length; i++) {
+  stuTotal = stuTotal + stuMarks[i];
+}
+let percent = stuTotal / stuMarks.length;
+p("Total = " + stuTotal + " | Percentage = " + percent + "% | Grade = " + gradeByPercent(percent));
+
+h("Copy elements of an array to another array");
+let src = [1, 2, 3, 4, 5];
+let dest = [];
+for (let i = 0; i < src.length; i++) {
+  dest[i] = src[i];
+}
+p("Source: " + src);
+p("Copy  : " + dest);
+
+h("Divide array into two arrays (half each)");
+let big = [20, 25, 30, 35, 40, 45, 50, 55];
+let half = big.length / 2;
+p("First half : " + big.slice(0, half));
+p("Second half: " + big.slice(half));
+
+h("Concatenate two arrays");
+let ca = [2, 4, 6, 8], cb = [1, 3, 5, 7];
+p(ca.concat(cb));
+
+h("Sort array in ascending & descending order");
+let sa = [8, 2, 6, 7, 3, 1];
+sa.sort(function (x, y) { return x - y; });
+p("Ascending : " + sa);
+sa.sort(function (x, y) { return y - x; });
+p("Descending: " + sa);
+
+h("Minimum and maximum element");
+let mm = [8, 2, 6, 7, 3, 1];
+let min = mm[0], max = mm[0];
+for (let i = 1; i < mm.length; i++) {
+  if (mm[i] < min) min = mm[i];
+  if (mm[i] > max) max = mm[i];
+}
+p("Minimum = " + min + " | Maximum = " + max);
+
+h("Union and intersection of sorted arrays");
+let ua = [4, 5, 6, 7, 8], ub = [2, 3, 4, 5, 6];
+let union = ua.slice();                    
+let inter = [];
+for (let i = 0; i < ub.length; i++) {
+  if (ua.includes(ub[i])) {
+    inter.push(ub[i]);                     
+  } else {
+    union.push(ub[i]);                     
+  }
+}
+union.sort(function (x, y) { return x - y; });
+p("Union       : " + union);
+p("Intersection: " + inter);
+
+h("Reverse a string");
+let rs = "Hello";
+let rr = "";
+for (let i = rs.length - 1; i >= 0; i--) {
+  rr = rr + rs[i];
+}
+p(rs + " -> " + rr);
+
+h("Search an element in an array");
+let se = [10, 20, 30, 40];
+let pos = se.indexOf(30);
+if (pos == -1) p("30 not found");
+else p("30 found at index " + pos);
+
+h("Search a character in a string");
+let sc = "JavaScript";
+let cp = sc.indexOf("S");
+if (cp == -1) p("'S' not found");
+else p("'S' found at index " + cp);
+
+h("Occurrence of 2 in the array");
+let oc = [1, 6, 7, 8, 2, 3, 4, 2, 9, 2, 2];
+let c2 = 0;
+for (let i = 0; i < oc.length; i++) {
+  if (oc[i] == 2) c2++;
+}
+p("2 occurs " + c2 + " times");
+</script>
+</body>
+</html>

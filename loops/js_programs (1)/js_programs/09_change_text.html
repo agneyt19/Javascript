@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>Change Text</title></head>
+<body>
+<h1 id="head">Welcome</h1>
+<button onclick="change()">Change Text</button>
+<script>
+function change() {
+  let h = document.getElementById("head");
+  if (h.innerHTML == "Welcome") h.innerHTML = "JavaScript is Fun!";
+  else h.innerHTML = "Welcome";
+}
+</script>
+</body>
+</html>

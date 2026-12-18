@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <button onclick="hide()">Hide</button>
+
+<div id="taskArea">
+  <p id="tasks">Hello, my name is Benjamin Netanyahu</p>
+</div>
+
+<button onclick="show()">Show</button>
+
+<script>
+  function hide() {
+    const paragraph = document.getElementById("tasks");
+    if (paragraph) {
+      paragraph.remove();
+    }
+  }
+
+  function show() {
+    
+   
+      const paragraph = document.createElement("p");
+      paragraph.id = "tasks";
+      paragraph.textContent = "Hello, my name is Benjamin Netanyahu";
+      document.getElementById("taskArea").appendChild(paragraph);
+    }
+  
+</script>
+  
+</script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head><title>Calculator</title></head>
+<body>
+<h2>Simple Calculator</h2>
+First value: <input type="number" id="a"><br><br>
+Second value: <input type="number" id="b"><br><br>
+Operator:
+<select id="op">
+  <option value="+">+</option>
+  <option value="-">-</option>
+  <option value="*">*</option>
+  <option value="/">/</option>
+  <option value="%">%</option>
+</select><br><br>
+<button onclick="calc()">Calculate</button>
+<p id="result"></p>
+<script>
+function calc() {
+  let r;
+  if (document.getElementById("a").value == "" || document.getElementById("b").value == "") {
+    document.getElementById("result").innerHTML = "Enter both values";
+    return;
+  }
+  let a = document.getElementById("a").valueAsNumber;
+  let b = document.getElementById("b").valueAsNumber;
+  let op = document.getElementById("op").value;
+  if (op == "+") r = a + b;
+  else if (op == "-") r = a - b;
+  else if (op == "*") r = a * b;
+  else if (op == "/") r = (b == 0) ? "Cannot divide by zero" : a / b;
+  else if (op == "%") r = (b == 0) ? "Cannot divide by zero" : a % b;
+  document.getElementById("result").innerHTML = "Result: " + r;
+}
+</script>
+</body>
+</html>

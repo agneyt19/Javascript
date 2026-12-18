@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><title>Multiplication Table</title></head>
+<body>
+<h2>Multiplication Table</h2>
+Number: <input type="number" id="n">
+<button onclick="table()">Show Table</button>
+<p id="result"></p>
+<script>
+function table() {
+  let n = document.getElementById("n").valueAsNumber;
+  let out = "";
+
+  for (let i = 1; i <= 10; i++) {
+    out = out + n + " x " + i + " = " + (n * i) + "<br>";
+  }
+
+  document.getElementById("result").innerHTML = out;
+}
+</script>
+</body>
+</html>

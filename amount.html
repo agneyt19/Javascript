@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a = 10000;
+        let w = 1000;
+        let l = 5000;
+        if(w<=a && w<=l && w%100==0){
+            document.write("amount withdrawn is " + w);
+            document.write("<br> remaining amount is " + (a-w));
+        }
+        else if(w%100!=0){
+            document.write("amount should be in multiples of 100");
+        }
+        else if(w>a){
+            document.write("insufficient balance");
+        }
+        else{
+            document.write("withdrawal limit exceeded");
+        }
+    </script>
+</body>
+</html>

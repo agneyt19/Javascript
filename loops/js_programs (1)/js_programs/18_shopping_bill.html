@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head><title>Shopping Bill</title></head>
+<body>
+<h2>Shopping Bill Calculator</h2>
+Product Price (Rs): <input type="number" id="price"><br><br>
+Quantity: <input type="number" id="qty"><br><br>
+<button onclick="showBill()">Calculate Bill</button>
+<p id="result"></p>
+<script>
+function calculateTotal(price, qty) {
+  return price * qty;
+}
+
+function showBill() {
+  let price = document.getElementById("price").valueAsNumber;
+  let qty = document.getElementById("qty").valueAsNumber;
+
+  let total = calculateTotal(price, qty);
+  let discount = 0;
+
+  if (total > 5000) {
+    discount = total * 0.10;
+  }
+
+  let payable = total - discount;
+  document.getElementById("result").innerHTML = "Final Payable: Rs " + payable;
+}
+
+</script>
+</body>
+</html>

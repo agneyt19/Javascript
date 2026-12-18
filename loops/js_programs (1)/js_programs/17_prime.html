@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head><title>Prime Check</title></head>
+<body>
+<h2>Prime Number Check</h2>
+Number: <input type="number" id="n">
+<button onclick="showResult()">Check Prime</button>
+<p id="result"></p>
+<script>
+function isPrime(n) {
+  if (n < 2) return false;
+  for (let i = 2; i < n; i++) {
+    if (n % i == 0) return false;
+  }
+  return true;
+}
+
+function showResult() {
+  let n = document.getElementById("n").valueAsNumber;
+  let r;
+
+  if (isPrime(n)) {
+    r = n + " is a prime number";
+  } else {
+    r = n + " is not a prime number";
+  }
+
+  document.getElementById("result").innerHTML = r;
+}
+
+</script>
+</body>
+</html>

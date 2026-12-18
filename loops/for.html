@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        for (let i = 0; i < 10; i++) {
+            document.write("Javascript <br>");
+        }
+    </script>
+
+    <script>
+        for (let i = 1; i <= 10; i++) {
+            document.write(" <br>", i);
+        }
+    </script>
+
+    <script>
+        for (let i = 2; i <= 10; i += 2) {
+            document.write(" <br>", i);
+        }
+    </script>
+
+    <script>
+        let a = [2, 4, 6, 8];
+        for (let i = 0; i < a.length; i++) {
+            document.write(a[i] + " ");
+        }
+    </script>
+<script>
+    let b = [];
+    let k = 2;
+    for (let i = 0; i < 5; i++) {
+        b[i] = k;
+        k = k + 2;
+    }
+
+   
+    for (let i = 0; i < b.length; i++) {
+        document.write("<br>", b[i] + " ");
+    }
+
+    
+    let sum = 0;
+    for (let i = 0; i < b.length; i++) {
+        b[i] += 2;
+        sum = sum + b[i];
+    }
+
+    document.write("<br><br>Updated array:");
+    for (let i = 0; i < b.length; i++) {
+        document.write("<br>", b[i] + " ");
+    }
+
+    document.write("<br>sum: ", sum);
+</script>
+<script>
+  let  nig=[1,3,4,8];
+  document.write("niggaray is")
+ for (let i = 0; i < nig.length; i++)
+ {
+    document.write("<br>",nig[i])
+ }
+ document.write("<br><br>Reversed nigarray:");
+    for (let i = nig.length - 1; i >= 0; i--) {
+        document.write("<br>", nig[i]);}
+
+</script>
+<script>
+    let x = [];
+let l = 10;
+
+for (let i = 0; i < 6; i++) {
+  x[i] = l;
+  l += 10;
+  document.write("<br>" + x[i]);
+}
+
+ b = [];
+ k = 0;
+
+for ( j = x.length - 1; j >= 0; j--) {
+  b[k] = x[j];
+  document.write("<br>" + b[k]);
+  k++;
+}
+    
+    
+</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head><title>Largest Number</title></head>
+<body>
+<h2>Largest of Three Numbers</h2>
+First: <input type="number" id="a"><br><br>
+Second: <input type="number" id="b"><br><br>
+Third: <input type="number" id="c"><br><br>
+<button onclick="largest()">Find Largest</button>
+<p id="result"></p>
+<script>
+function largest() {
+  let a = document.getElementById("a").valueAsNumber;
+  let b = document.getElementById("b").valueAsNumber;
+  let c = document.getElementById("c").valueAsNumber;
+  let r;
+
+  if (a >= b && a >= c) {
+    r = "Largest: " + a;
+  } else if (b >= a && b >= c) {
+    r = "Largest: " + b;
+  } else {
+    r = "Largest: " + c;
+  }
+
+  document.getElementById("result").innerHTML = r;
+}
+</script>
+</body>
+</html>

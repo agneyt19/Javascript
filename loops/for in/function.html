@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function sum(a, b) {
+            s = a * b
+            document.write("<br>product is : ", s)
+        }
+        a = 4
+        b = 5
+        sum(a, b);
+        sum(3, 2);
+    </script>
+    <script>
+        function p(a, b) {
+            s = 5 * 4
+            return s
+        }
+        pro = p();
+        document.write("<br>product is : ", pro)
+    </script>
+    <script>
+        function calculate(a, b, operator) {
+            switch (operator) {
+                case "+":
+                    return a + b;
+                case "-":
+                    return a - b;
+                case "*":
+                    return a * b;
+                case "/":
+                    return a / b;
+                default:
+                    return "Invalid operator";
+                    break;
+            }
+        }
+
+        document.write("<br> the result is:" + calculate(10, 5, "+"));
+         document.write("<br> the result is:" + calculate(10, 5, "/"));
+
+
+    </script>
+</body>
+
+</html>

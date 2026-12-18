@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <script>
+    x=[2,4,6,8]
+    document.write("element in second elementof array is " + x[2]);
+    x.push(10);
+    document.write("<br> elements in array after push is " + x);
+    x.pop();
+    document.write("<br> elements in array after pop is " + x);
+  
+    document.write("<br> addition of 2nd and 3rd element is " + (x[1]+x[2]));
+    
+    
+
+    str="Javascript is a powerful language for creating dynamic web pages.";
+    str.length;
+    document.write("<br> length of string is " + str.length);  
+     document.write("<br> 4th character of string is " + str[3]);
+     document.write("<br> 1st character of string is " + str[0]);
+     document.write("<br> 10th character of string is " + str[9]);
+
+    document.write("<br> string at 6th position is " + str.charAt(5));
+    document.write("<br> string at 1st position is " + str.charAt(0));
+    document.write("<br> getting 2 words from string is " + str.substring(0,10));
+    document.write("<br> getting 2 words from string is " + str.substring(11,21));
+    document.write("<br> getting 2 words from string is " + str.substring(0,10) + " " + str.substring(11,21));
+    
+
+    document.write("<br> getting 2 words from string is " + str.slice(0,10));
+    document.write("<br> getting 2 words from string is " + str.slice(11,21));
+    
+    document.write("<br> getting 2 words from string is " + str.slice(0,10) + " " + str.slice(11,21));
+
+    
+    document.write("<br> position of word powerful in string is " + str.search("powerful"));
+    document.write("<br> position of word dynamic in string is " + str.search("dynamic"));
+
+    document.write("<br> replacing word dynamic with static in string is " + str.replace("dynamic","static"));
+    document.write("<br> replacing word creating with deleting in string is " + str.replace("creating","deleting"));
+    document.write("<br> position of word creating in string is " + str.toUpperCase());
+    document.write("<br> converting 4th character to upper case is " + str[3].toUpperCase());
+    document.write("<br> converting 1st character to upper case is " + str[0].toUpperCase());
+    document.write("<br> converting 10th character to upper case is " + str[8].toLowerCase());
+    document.write("<br> converting 4th character to lower case is " + str[3].toLowerCase());
+
+    x1="www.google.com";
+    document.write("<br> splitting string is " + x1.split("."));
+p="hello world";
+c="bye";
+l="forever"
+document.write("<br> concatenating string is " + p.concat(" ",c, " ",l));
+let a=4;
+        if(a%2==0){
+            document.write("<br> " + a + " is even");
+        }
+
+    </script>
+</body>
+</html>

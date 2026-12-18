@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>JavaScript Exercises</title>
+</head>
+<body>
+<h1>JavaScript Exercises</h1>
+
+
+<h3>1. Paragraph about me</h3>
+<script>
+var para = document.createElement("p");
+para.textContent = "Hi, I am a student learning web development with HTML, CSS and JavaScript.";
+document.body.appendChild(para);
+</script>
+
+<!-- 2. Unordered list of cinemas -->
+<h3>2. Cinemas</h3>
+<script>
+var cinemas = ["PVR Cinemas", "INOX", "Carnival Cinemas", "Kairali Theatre"];
+var ul = document.createElement("ul");
+for (var i = 0; i < cinemas.length; i++) {
+  var li = document.createElement("li");
+  li.textContent = cinemas[i];
+  ul.appendChild(li);
+}
+document.body.appendChild(ul);
+</script>
+
+<!-- 3. Dropdown of programming language classes -->
+<h3>3. Programming language classes</h3>
+<script>
+var langs = ["JavaScript", "Python", "Java", "C++"];
+var langSelect = document.createElement("select");
+for (var i = 0; i < langs.length; i++) {
+  var opt = document.createElement("option");
+  opt.value = langs[i];
+  opt.textContent = langs[i] + " Class";
+  langSelect.appendChild(opt);
+}
+document.body.appendChild(langSelect);
+</script>
+
+<!-- 4. KBA experience radio buttons (add to your KBA-courses page) -->
+<h3>4. Experience on KBA</h3>
+<p>
+  <input type="radio" name="kba" value="Good"> Good
+  <input type="radio" name="kba" value="Average"> Average
+  <input type="radio" name="kba" value="Bad"> Bad
+</p>
+
+<!-- 5. Cakes dropdown, print value of second option -->
+<h3>5. Cakes dropdown</h3>
+<select id="cakes">
+  <option value="Black Forest">Black Forest</option>
+  <option value="Red Velvet">Red Velvet</option>
+  <option value="Pineapple">Pineapple</option>
+</select>
+<script>
+var cakes = document.getElementById("cakes");
+document.write("<p>Second option value: " + cakes.options[1].value + "</p>");
+</script>
+
+<!-- 6. Full name in uppercase -->
+<h3>6. Full name</h3>
+<script>
+var fname = "Anu";
+var lname = "Menon";
+document.write((fname + " " + lname).toUpperCase());
+</script>
+
+<!-- 7. Substrings combined into a sentence -->
+<h3>7. Substrings</h3>
+<script>
+var text = "You can study anything if you have a will to do it";
+var s1 = text.substring(0, 13);   // You can study
+var s2 = text.substring(26, 29);  // you
+var s3 = text.substring(37, 41);  // will
+var s4 = text.substring(45);      // do it
+document.write(s1 + " if " + s2 + " have a " + s3 + " to " + s4 + ".");
+</script>
+
+<!-- 8. Replace MongoDB with Blockchain -->
+<h3>8. Replace</h3>
+<script>
+var mongo = "MongoDB is a decentralised distributed ledger. MongoDB can eliminate centralisation.";
+document.write(mongo.replaceAll("MongoDB", "Blockchain"));
+</script>
+
+<!-- 9. substring / substr -->
+<h3>9. substring / substr</h3>
+<script>
+document.write(mongo.substring(0, 46) + "<br>");
+document.write(mongo.substr(0, 46));
+</script>
+
+<!-- 10. Compare strings -->
+<h3>10. Compare strings</h3>
+<script>
+var result = "Hello World" === "hEllO World";
+document.write("Result: " + result + "<br>Type: " + typeof result);
+</script>
+
+<!-- 11. Age statement -->
+<h3>11. Age</h3>
+<script>
+var age = 20;
+var brotherAge = age + 10;
+document.write("I am " + age + " yrs of old and my brother is 10 yrs older to me. He is now " + brotherAge + " years old.");
+</script>
+
+<!-- 12. Name and place in uppercase -->
+<h3>12. Name and place</h3>
+<script>
+var first = "Anu";
+var last = "Menon";
+var place = "Thiruvananthapuram";
+document.write("My name is " + first.toUpperCase() + " " + last.toUpperCase() + ". I live in " + place.toUpperCase() + ".");
+</script>
+
+<!-- 13. Change 'like' to 'don't like' -->
+<h3>13. like to don't like</h3>
+<script>
+var st1 = "I like to play video games.";
+document.write(st1.replace("like", "don't like") + "<br>");
+var st2 = "I don't like Hide & seek";
+document.write(st2.replace("don't like", "like"));
+</script>
+
+<!-- 14. Swap with temp variable -->
+<h3>14. Swap (temp)</h3>
+<script>
+var a = 5;
+var b = 10;
+document.write("Before: a=" + a + ", b=" + b + "<br>");
+var temp = a;
+a = b;
+b = temp;
+document.write("After: a=" + a + ", b=" + b);
+</script>
+
+<!-- 15. Swap without temp variable -->
+<h3>15. Swap (no temp)</h3>
+<script>
+var x = 5;
+var y = 10;
+document.write("Before: x=" + x + ", y=" + y + "<br>");
+x = x + y;
+y = x - y;
+x = x - y;
+document.write("After: x=" + x + ", y=" + y);
+</script>
+
+<!-- 16. Celsius to Fahrenheit -->
+<h3>16. Celsius to Fahrenheit</h3>
+<script>
+var celsius = 37;
+var fahrenheit = (celsius * 9 / 5) + 32;
+document.write(celsius + " C = " + fahrenheit + " F");
+</script>
+
+<!-- 17. Square -->
+<h3>17. Square of a number</h3>
+<script>
+var num = 4;
+document.write("Square of " + num + " = " + (num * num));
+</script>
+
+<!-- 18. Cube -->
+<h3>18. Cube of a number</h3>
+<script>
+document.write("Cube of " + num + " = " + (num * num * num));
+</script>
+
+<!-- 19. Areas -->
+<h3>19. Areas</h3>
+<script>
+var side = 5, radius = 7, length = 8, width = 3, base = 6, height = 4;
+document.write("Square: " + (side * side) + "<br>");
+document.write("Circle: " + (3.14159 * radius * radius) + "<br>");
+document.write("Rectangle: " + (length * width) + "<br>");
+document.write("Triangle: " + (0.5 * base * height));
+</script>
+
+<!-- 20. Perimeters -->
+<h3>20. Perimeters</h3>
+<script>
+var t1 = 3, t2 = 4, t3 = 5;
+document.write("Rectangle: " + (2 * (length + width)) + "<br>");
+document.write("Square: " + (4 * side) + "<br>");
+document.write("Circle: " + (2 * 3.14159 * radius) + "<br>");
+document.write("Triangle: " + (t1 + t2 + t3));
+</script>
+
+<!-- 21. Simple and compound interest -->
+<h3>21. Simple and compound interest</h3>
+<script>
+var p = 10000, rate = 5, time = 3;
+var si = (p * rate * time) / 100;
+var amount = p * Math.pow(1 + rate / 100, time);
+var ci = amount - p;
+document.write("Simple Interest: " + si + "<br>");
+document.write("Compound Interest: " + ci);
+</script>
+
+<!-- 22. Largest of two -->
+<h3>22. Largest of two numbers</h3>
+<script>
+var n1 = 12, n2 = 20;
+if (n1 > n2) {
+  document.write(n1 + " is largest");
+} else {
+  document.write(n2 + " is largest");
+}
+</script>
+
+<!-- 23. Smallest of three -->
+<h3>23. Smallest of three numbers</h3>
+<script>
+var m1 = 12, m2 = 7, m3 = 20;
+if (m1 < m2 && m1 < m3) {
+  document.write(m1 + " is smallest");
+} else if (m2 < m3) {
+  document.write(m2 + " is smallest");
+} else {
+  document.write(m3 + " is smallest");
+}
+</script>
+
+<!-- 24. Zero, positive or negative -->
+<h3>24. Zero, positive or negative</h3>
+<script>
+var value = -8;
+if (value == 0) {
+  document.write(value + " is zero");
+} else if (value > 0) {
+  document.write(value + " is positive");
+} else {
+  document.write(value + " is negative");
+}
+</script>
+
+</body>
+</html>

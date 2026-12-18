@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>JS Loop Programs</title>
+</head>
+<body>
+<h1>Loop Programs (JavaScript)</h1>
+<p>Change the sample values at the top of each program to try other inputs.</p>
+
+<script>
+function h(t) { document.write("<h3>" + t + "</h3>"); }
+function p(t) { document.write(t + "<br>"); }
+
+// ===================== 1 =====================
+h("1. First 10 natural numbers");
+for (let i = 1; i <= 10; i++) {
+  document.write(i + " ");
+}
+p("");
+
+// ===================== 2 =====================
+h("2. Sum of first 10 natural numbers");
+let sum = 0;
+for (let i = 1; i <= 10; i++) {
+  sum = sum + i;
+}
+p("Sum = " + sum);
+
+// ===================== 3 =====================
+h("3. n terms of natural numbers and their sum");
+let n = 7;
+sum = 0;
+for (let i = 1; i <= n; i++) {
+  document.write(i + " ");
+  sum = sum + i;
+}
+p("<br>Sum = " + sum);
+
+// ===================== 4 =====================
+h("4. Read first 10 numbers - sum and average");
+let nums = [4, 8, 15, 16, 23, 42, 5, 9, 12, 6];      
+sum = 0;
+for (let i = 0; i < 10; i++) {
+  sum = sum + nums[i];
+}
+p("Numbers: " + nums);
+p("Sum = " + sum);
+p("Average = " + sum / 10);
+
+// ===================== 5 =====================
+h("5. Cube of numbers from 10 to 25");
+for (let i = 10; i <= 25; i++) {
+  p("Cube of " + i + " = " + i * i * i);
+}
+
+// ===================== 6 =====================
+h("6. Multiplication table of a given integer");
+n = 5;
+for (let i = 1; i <= 10; i++) {
+  p(n + " x " + i + " = " + n * i);
+}
+
+// ===================== 7 =====================
+h("7. First n odd natural numbers and their sum");
+n = 6;
+sum = 0;
+for (let i = 1; i <= n; i++) {
+  document.write((2 * i - 1) + " ");
+  sum = sum + (2 * i - 1);
+}
+p("<br>Sum = " + sum);
+
+// ===================== 8 =====================
+h("8. Pattern 1 / 12 / 123 / 1234");
+document.write("<pre>");
+for (let i = 1; i <= 4; i++) {
+  for (let j = 1; j <= i; j++) {
+    document.write(j);
+  }
+  document.write("\n");
+}
+document.write("</pre>");
+
+// ===================== 9 =====================
+h("9. Pattern 1 / 22 / 333 / 4444");
+document.write("<pre>");
+for (let i = 1; i <= 4; i++) {
+  for (let j = 1; j <= i; j++) {
+    document.write(i);
+  }
+  document.write("\n");
+}
+document.write("</pre>");
+
+// ===================== 10 =====================
+h("10. Right angle triangle with number increased by 1");
+document.write("<pre>");
+let num = 1;
+for (let i = 1; i <= 4; i++) {
+  for (let j = 1; j <= i; j++) {
+    document.write(num + " ");
+    num++;
+  }
+  document.write("\n");
+}
+document.write("</pre>");
+
+// ===================== 11 =====================
+h("11. Pyramid with numbers increased by 1");
+document.write("<pre>");
+num = 1;
+for (let i = 1; i <= 4; i++) {
+  for (let s = 1; s <= 4 - i; s++) {
+    document.write(" ");
+  }
+  for (let j = 1; j <= i; j++) {
+    document.write(num + " ");
+    num++;
+  }
+  document.write("\n");
+}
+document.write("</pre>");
+
+// ===================== 12 =====================
+h("12. Pyramid with asterisk");
+document.write("<pre>");
+for (let i = 1; i <= 4; i++) {
+  for (let s = 1; s <= 4 - i; s++) {
+    document.write(" ");
+  }
+  for (let j = 1; j <= i; j++) {
+    document.write("* ");
+  }
+  document.write("\n");
+}
+document.write("</pre>");
+
+// ===================== 13 =====================
+h("13. Sum of n terms of even natural numbers");
+n = 6;
+sum = 0;
+for (let i = 1; i <= n; i++) {
+  document.write(2 * i + " ");
+  sum = sum + 2 * i;
+}
+p("<br>Sum = " + sum);
+
+// ===================== 14 =====================
+h("14. Palindrome number");
+n = 121;
+let temp = n, rev = 0;
+while (temp > 0) {
+  rev = rev * 10 + temp % 10;
+  temp = Math.floor(temp / 10);
+}
+if (rev == n) p(n + " is a palindrome");
+else p(n + " is not a palindrome");
+
+// ===================== 15 =====================
+h("15. Print a string in reverse order");
+let str = "Hello World";
+let r = "";
+for (let i = str.length - 1; i >= 0; i--) {
+  r = r + str[i];
+}
+p(str + " -> " + r);
+
+// ===================== 16 =====================
+h("16. Length of a string without using length");
+str = "Hello World";
+let len = 0;
+while (str[len] !== undefined) {      
+  len++;
+}
+p("Length of '" + str + "' = " + len);
+
+// ===================== 17 =====================
+h("17. Count uppercase, lowercase and other characters");
+str = "Hello World 123!";
+let upper = 0, lower = 0, other = 0;
+for (let i = 0; i < str.length; i++) {
+  if (str[i] >= "A" && str[i] <= "Z") upper++;
+  else if (str[i] >= "a" && str[i] <= "z") lower++;
+  else other++;
+}
+p("String: " + str);
+p("Uppercase = " + upper + ", Lowercase = " + lower + ", Other = " + other);
+</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head><title>Factorial</title></head>
+<body>
+<h2>Factorial</h2>
+Number: <input type="number" id="n">
+<button onclick="showFactorial()">Calculate Factorial</button>
+<p id="result"></p>
+<script>
+function factorial(n) {
+  let f = 1;
+  for (let i = 1; i <= n; i++) {
+    f = f * i;
+  }
+  return f;
+}
+
+function showFactorial() {
+  let n = document.getElementById("n").valueAsNumber;
+  let result = factorial(n);
+  document.getElementById("result").innerHTML = "Factorial of " + n + " = " + result;
+}
+</script>
+</body>
+</html>
